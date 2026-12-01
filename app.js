@@ -1,5 +1,5 @@
 'use strict';
-const API_BASE_URL = (window.API_BASE_URL || 'http://localhost:3000').replace(/\/+$/, '');
+const API_BASE_URL = (window.API_BASE_URL || 'https://secure-note-taking-application-backend-37is.onrender.com').replace(/\/+$/, '');
 const $ = (s) => document.querySelector(s);
 const el = (tag, attrs = {}, ...kids) => {
   const e = document.createElement(tag);
